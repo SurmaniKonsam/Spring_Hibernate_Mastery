@@ -13,6 +13,10 @@ public class Transaction {
 
     private String type;
 
+
+    /**
+     * Wherever joinColumn resides, the entity class will represent the child or foreign key relation.
+     */
     @ManyToOne
     @JoinColumn(name = "account_id")
     private Account account;

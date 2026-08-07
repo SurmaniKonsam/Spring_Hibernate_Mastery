@@ -32,6 +32,9 @@ public class Account {
 
     private Double balance;
 
+    /**
+     * Wherever mappedBy or @OneToMany resides, the entity class will represent the parent.
+     */
     @OneToMany(
             mappedBy = "account",
             cascade = CascadeType.ALL,
